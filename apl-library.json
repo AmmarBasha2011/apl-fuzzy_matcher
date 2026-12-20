@@ -1,0 +1,20 @@
+{
+  "name": "fuzzy_matcher",
+  "package": "fuzzy-matcher",
+  "version": "1.0.0",
+  "title": "مكتبة fuzzy_matcher للغة APL",
+  "description": "مكتبة fuzzy_matcher للغة APL. كلمات عربية للغة APL تلف حزمة fuzzy_matcher.",
+  "entry": "fuzzy_matcher_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fuzzy-matcher"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fuzzy_matcher"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fuzzy_matcher"
+}
